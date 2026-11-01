@@ -1,6 +1,6 @@
 # Wächterklingel – Basis-Blockliste
 # Quelle: Maßnahmenliste der Bundesnetzagentur (Rufnummernmissbrauch)
-# Stand: 2026-10-18  Nummern: 10211
+# Stand: 2026-11-01  Nummern: 10211
 01634590999
 03030015309
 01783680158
